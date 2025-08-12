@@ -1,0 +1,7 @@
+C:\Users\erick\source\repos\OrdenComida\bin\Debug\OrdenComida.exe.config
+C:\Users\erick\source\repos\OrdenComida\bin\Debug\OrdenComida.exe
+C:\Users\erick\source\repos\OrdenComida\bin\Debug\OrdenComida.pdb
+C:\Users\erick\source\repos\OrdenComida\obj\Debug\OrdenComida.csproj.AssemblyReference.cache
+C:\Users\erick\source\repos\OrdenComida\obj\Debug\OrdenComida.csproj.CoreCompileInputs.cache
+C:\Users\erick\source\repos\OrdenComida\obj\Debug\OrdenComida.exe
+C:\Users\erick\source\repos\OrdenComida\obj\Debug\OrdenComida.pdb
